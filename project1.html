@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI・LLMデータセンター向け特殊塗料 開発企画 | オキツモ社内提案</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="OKITSUMO Logo" class="nav-logo">
+      <div class="nav-brand-text">
+        <span class="nav-brand-main">オキツモ株式会社</span>
+        <span class="nav-brand-sub">AI・LLM DC Coating Proposal</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">概要・市場背景</a></li><li><a href="project1.html" class="active">企画1: 結露防止・防食</a></li><li><a href="project2.html">企画2: 放熱・熱管理</a></li><li><a href="project3.html">企画3: 低反射・光学黒</a></li><li><a href="roadmap.html">優先度・工程表</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="hero-banner" style="background: linear-gradient(135deg, #0e4b75 0%, #0284c7 100%);">
+      <div class="hero-header-row">
+        <div class="hero-logo-box">
+          <img src="logo.png" alt="OKITSUMO" class="hero-logo">
+        </div>
+        <span class="hero-tag">開発企画 1</span>
+      </div>
+      <h1 class="hero-title">液冷設備向け 結露防止・防食・補修コーティング</h1>
+      <p style="font-size: 1.1rem; color: #e0f2fe;">配管・熱交換器・架台の結露腐食を防ぎ、無停止で現場保全を実現する</p>
+    </div>
+
+    <!-- コンセプト -->
+    <div class="concept-box blue">
+      <div style="font-weight: 600; color: #1e40af; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.1em; text-align: center;">Project Concept</div>
+      <div class="concept-quote">「止めない冷却インフラ」</div>
+      <p style="text-align: center; color: #334155; font-size: 0.95rem;">
+        AI・GPUサーバーの高密度液冷に伴う表面結露・腐食リスクを現場補修型コーティングでシャットアウト。
+      </p>
+    </div>
+
+    <!-- 課題とオキツモの強み -->
+    <div class="grid-2">
+      <div class="card">
+        <h2 class="card-title">解決する現場の深刻な課題</h2>
+        <ul style="padding-left: 1.2rem; color: #475569; display: flex; flex-direction: column; gap: 0.7rem;">
+          <li><strong>表面結露と発錆:</strong> 冷却水・グリコール水配管外面の結露による急激な金属腐食。</li>
+          <li><strong>複雑形状部の防食難:</strong> 継手・フランジ・バルブなど保温材が巻きにくい箇所の腐食。</li>
+          <li><strong>冷熱サイクルストレス:</strong> 急激な温度変動による既存塗膜のクラック・剥離。</li>
+          <li><strong>CUI (保温材下腐食):</strong> 保温材の隙間から侵入した結露水が配管を内部から腐食。</li>
+          <li><strong>停止工事の莫大な損失:</strong> AIデータセンターを停止できないため、補修が困難。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">オキツモの保有技術との親和性</h2>
+        <ul style="padding-left: 1.2rem; color: #475569; display: flex; flex-direction: column; gap: 0.7rem;">
+          <li><strong>現場用耐熱・防食技術:</strong> 常温乾燥〜150℃硬化でボイラ・配管補修の実績多数。</li>
+          <li><strong>断熱＆バリアフィラー設計:</strong> マイカ（雲母）・シリカ配合による低熱伝導＋水蒸気遮断。</li>
+          <li><strong>優れた耐液性:</strong> グリコール水・水・洗浄薬品への高い耐久設計ノウハウ。</li>
+          <li><strong>現場施工性:</strong> 刷毛・ローラー・エアレススプレー対応で狭所・既設設備に容易に施工可能。</li>
+          <li><strong>調色・意匠機能:</strong> 配管系統や危険箇所を色分け識別できる高い調色技術。</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- イラスト / メカニズム -->
+    <div class="card">
+      <h2 class="card-title">防食・結露抑制の塗膜メカニズム（概念図）</h2>
+      <div style="background: #f8fafc; border-radius: 12px; padding: 2rem; border: 1px solid #e2e8f0; text-align: center;">
+        <svg viewBox="0 0 700 220" style="max-width: 100%; height: auto;">
+          <!-- Pipe Metal Base -->
+          <rect x="50" y="160" width="600" height="40" fill="#94a3b8" rx="4"/>
+          <text x="350" y="185" text-anchor="middle" fill="#ffffff" font-weight="bold" font-size="14">冷却水配管・熱交換器 金属基材 (冷温: 10〜25℃)</text>
+          
+          <!-- Primer / Anticorrosive Layer -->
+          <rect x="50" y="115" width="600" height="40" fill="#3b82f6" opacity="0.85" rx="2"/>
+          <text x="350" y="140" text-anchor="middle" fill="#ffffff" font-weight="bold" font-size="13">防食プライマー層（防錆顔料・高密着バリア設計）</text>
+
+          <!-- Top Coat / Insulative Layer -->
+          <rect x="50" y="70" width="600" height="40" fill="#0284c7" opacity="0.9" rx="4"/>
+          <text x="350" y="95" text-anchor="middle" fill="#ffffff" font-weight="bold" font-size="13">結露抑制・断熱トップコート（低熱伝導フィラー＋調色意匠）</text>
+
+          <!-- External Ambient -->
+          <text x="350" y="35" text-anchor="middle" fill="#64748b" font-weight="bold" font-size="14">高温多湿な外気環境（湿気・水蒸気の侵入をシャットアウト）</text>
+          
+          <!-- Moisture drops blocked -->
+          <circle cx="150" cy="50" r="6" fill="#38bdf8"/>
+          <path d="M150 40 L150 60" stroke="#ef4444" stroke-width="2"/>
+          <circle cx="550" cy="50" r="6" fill="#38bdf8"/>
+          <path d="M550 40 L550 60" stroke="#ef4444" stroke-width="2"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 製品仕様の方向性 -->
+    <div class="card">
+      <h2 class="card-title">製品仕様・顧客価値マトリクス</h2>
+      <table class="styled-table">
+        <thead>
+          <tr>
+            <th style="width: 20%;">必要性能</th>
+            <th style="width: 45%;">開発設計の方向性</th>
+            <th style="width: 35%;">提供する顧客価値</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>結露抑制性</strong></td>
+            <td>中空シリカ・低熱伝導フィラーによる塗膜表面温度の緩和、最適膜厚設計</td>
+            <td>配管からの水滴落下防止、電子基板への漏水事故防止</td>
+          </tr>
+          <tr>
+            <td><strong>重防食性</strong></td>
+            <td>板状雲母（マイカ）による水蒸気バリア＋無公害防錆顔料</td>
+            <td>CDU、配管、熱交換器、架台の長寿命化</td>
+          </tr>
+          <tr>
+            <td><strong>耐液性・耐薬品</strong></td>
+            <td>グリコール水浸漬、冷熱衝撃サイクル試験のクリア</td>
+            <td>冷却液漏洩時にも塗膜剥離・溶解を起こさない高信頼性</td>
+          </tr>
+          <tr>
+            <td><strong>現場施工性</strong></td>
+            <td>常温乾燥＆刷毛・ローラー・スプレー対応の2液型/1液型設計</td>
+            <td>稼働中・狭所でも大掛かりな足場・乾燥炉なしで補修可能</td>
+          </tr>
+          <tr>
+            <td><strong>保全・識別性</strong></td>
+            <td>冷水系・往き戻り・危険系統ごとの明瞭なカラーバリエーション</td>
+            <td>DC内メンテナンス時の誤認防止・作業安全性向上</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- 営業先と小投資開発ステップ -->
+    <div class="grid-2">
+      <div class="card">
+        <h2 class="card-title">初期ターゲット営業先</h2>
+        <div style="display: flex; flex-direction: column; gap: 1rem;">
+          <div style="background: #f1f5f9; padding: 1rem; border-radius: 8px;">
+            <strong style="color: #0f2b48;">① 冷却・空調設備エンジニアリング会社</strong>
+            <p style="font-size: 0.88rem; color: #475569; margin-top: 0.3rem;">データセンターや大型工場の配管・CDU施工・保守を担う企業。</p>
+          </div>
+          <div style="background: #f1f5f9; padding: 1rem; border-radius: 8px;">
+            <strong style="color: #0f2b48;">② 設備保全・防食工事業者</strong>
+            <p style="font-size: 0.88rem; color: #475569; margin-top: 0.3rem;">冷凍機、コンプレッサー、配管ラックの塗り替え補修を行う施工業者。</p>
+          </div>
+          <div style="background: #f1f5f9; padding: 1rem; border-radius: 8px;">
+            <strong style="color: #0f2b48;">③ 大学・研究所・製造業AI計算室</strong>
+            <p style="font-size: 0.88rem; color: #475569; margin-top: 0.3rem;">自社でGPUクラスタや液冷実験設備を運用する現場。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">小投資での開発ステップ & 特許戦略</h2>
+        <div class="timeline">
+          <div class="timeline-item">
+            <strong>Step 1: 既存現場用塗料の処方アレンジ</strong>
+            <p style="font-size: 0.85rem; color: #64748b;">既存の200℃現場用塗料・防食系バインダーをベースに低熱伝導フィラーを分散配合。</p>
+          </div>
+          <div class="timeline-item">
+            <strong>Step 2: 液冷模擬環境での基礎評価</strong>
+            <p style="font-size: 0.85rem; color: #64748b;">グリコール浸漬・結露サイクル・塩水噴霧・密着性試験を実施。</p>
+          </div>
+          <div class="timeline-item">
+            <strong>Step 3: 既存顧客の工場冷却設備で実証</strong>
+            <p style="font-size: 0.85rem; color: #64748b;">コンプレッサーや工場の冷水配管でフィールドテストを行い、データ蓄積後にDCへ展開。</p>
+          </div>
+        </div>
+        <p style="font-size: 0.82rem; color: #64748b; background: #fffbeb; padding: 0.6rem; border-radius: 6px; border: 1px solid #fef3c7;">
+          <strong>特許配慮:</strong> 先端ナノ材料や特殊液浸液依存を避け、汎用樹脂＋雲母・シリカ・リン酸塩顔料の独自比率・施工用途でFTOを確保。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <img src="logo.png" alt="OKITSUMO Logo" class="footer-logo">
+    <p><strong>株式会社オキツモ 社内技術提案資料</strong></p>
+    <p style="margin-top: 0.4rem;">作成者: 伊藤 明文 ｜ 作成日: 2026年8月21日</p>
+    <p style="margin-top: 0.4rem; font-size: 0.8rem; color: #94a3b8;">※ 本資料は社内での技術・事業検討用です。特許調査(FTO)及び専門家確認を開発・販売前に実施します。</p>
+  </footer>
+</body>
+</html>

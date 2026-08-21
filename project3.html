@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI・LLMデータセンター向け特殊塗料 開発企画 | オキツモ社内提案</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="OKITSUMO Logo" class="nav-logo">
+      <div class="nav-brand-text">
+        <span class="nav-brand-main">オキツモ株式会社</span>
+        <span class="nav-brand-sub">AI・LLM DC Coating Proposal</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">概要・市場背景</a></li><li><a href="project1.html">企画1: 結露防止・防食</a></li><li><a href="project2.html">企画2: 放熱・熱管理</a></li><li><a href="project3.html" class="active">企画3: 低反射・光学黒</a></li><li><a href="roadmap.html">優先度・工程表</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="hero-banner" style="background: linear-gradient(135deg, #090d16 0%, #1e293b 100%);">
+      <div class="hero-header-row">
+        <div class="hero-logo-box">
+          <img src="logo.png" alt="OKITSUMO" class="hero-logo">
+        </div>
+        <span class="hero-tag">開発企画 3</span>
+      </div>
+      <h1 class="hero-title">AI視覚・近赤外センサー向け 低反射耐熱黒色塗料</h1>
+      <p style="font-size: 1.1rem; color: #94a3b8;">T-BLACK技術を発展させ、AI画像検査・LiDAR・ロボットの迷光・反射ノイズを極小化</p>
+    </div>
+
+    <!-- コンセプト -->
+    <div class="concept-box dark">
+      <div style="font-weight: 600; color: #38bdf8; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.1em; text-align: center;">Project Concept</div>
+      <div class="concept-quote">「AIの目を、正確にする黒」</div>
+      <p style="text-align: center; color: #cbd5e1; font-size: 0.95rem;">
+        可視光から近赤外光(850nm/940nm)までの乱反射を抑え、AIセンシングの認識精度と安定性を極限まで高める。
+      </p>
+    </div>
+
+    <!-- 背景とT-BLACKの展開 -->
+    <div class="grid-2">
+      <div class="card">
+        <h2 class="card-title">光学・AIセンシングが抱える課題</h2>
+        <ul style="padding-left: 1.2rem; color: #475569; display: flex; flex-direction: column; gap: 0.7rem;">
+          <li><strong>内部迷光・フレア:</strong> カメラ筐体や鏡筒内部の反射光による画像コントラスト低下。</li>
+          <li><strong>近赤外線ノイズ:</strong> LiDARやToFセンサーで850/940nm光が内部乱反射し距離測定誤差が発生。</li>
+          <li><strong>高温・高熱による劣化:</strong> 照明や高発熱プロセッサ隣接部での塗膜熱劣化・反射率上昇。</li>
+          <li><strong>アウトガス汚染:</strong> 塗膜から発生する微量ガスがレンズやセンサー受光面を白濁・汚染。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">オキツモ「T-BLACK」技術の展開可能性</h2>
+        <p style="font-size: 0.9rem; color: #475569; margin-bottom: 1rem;">
+          オキツモは近赤外センサー向け機能性低反射シリーズ<strong>「T-BLACK」</strong>を開発・上市しています。
+          この知見をベースに、AI・FA検査用途に必要な仕様を追加検証することで、短期間・低投資での用途開拓が可能です。
+        </p>
+        <div style="background: #f8fafc; padding: 0.8rem 1rem; border-radius: 8px; border-left: 3px solid #0284c7; font-size: 0.88rem;">
+          ✓ プロジェクター・車載ヘッドライトでの耐熱光制御実績<br>
+          ✓ 近赤外波長(850nm, 940nm)に最適化した微細表面設計<br>
+          ✓ 耐熱・耐湿・低アウトガスを両立する無機・ハイブリッド塗膜
+        </div>
+      </div>
+    </div>
+
+    <!-- 反射率グラフ & 比較 -->
+    <div class="card">
+      <h2 class="card-title">波長別反射率イメージ（低反射黒の優位性）</h2>
+      <div class="grid-2" style="align-items: center;">
+        <div style="background: #fff; padding: 1rem; border-radius: 10px; border: 1px solid #e2e8f0;">
+          <canvas id="opticsChart" width="400" height="230"></canvas>
+        </div>
+        <div>
+          <h4 style="color: #0f2b48; margin-bottom: 0.5rem;">3大開発フォーカス</h4>
+          <ol style="padding-left: 1.2rem; color: #475569; display: flex; flex-direction: column; gap: 0.6rem; font-size: 0.9rem;">
+            <li><strong>特定波長(850/940nm)の低反射化:</strong> 近赤外LiDAR・深度カメラの受光感度を最適化。</li>
+            <li><strong>耐熱・耐湿・耐候性の保証:</strong> 車載・屋外ロボットや高温照明下でも光学特性を維持。</li>
+            <li><strong>低アウトガス・低発塵性:</strong> 密閉センサーモジュール内でのレンズ曇りを完全防止。</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+
+    <!-- 有望市場・営業先 -->
+    <div class="card">
+      <h2 class="card-title">有望市場とターゲット営業先</h2>
+      <table class="styled-table">
+        <thead>
+          <tr>
+            <th>市場分野</th>
+            <th>想定塗布部位</th>
+            <th>主な営業先</th>
+            <th>提供価値</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>AI画像検査・FA</strong></td>
+            <td>カメラ鏡筒、検査治具、遮光フード</td>
+            <td>画像処理・検査装置メーカー</td>
+            <td>迷光をカットし、微細キズの誤検出・見逃しを防止</td>
+          </tr>
+          <tr>
+            <td><strong>物流・製造ロボット</strong></td>
+            <td>LiDAR筐体、3Dカメラユニット内壁</td>
+            <td>AGV・ロボットメーカー</td>
+            <td>測距ノイズを抑え、自己位置推定の精度を安定化</td>
+          </tr>
+          <tr>
+            <td><strong>車載・モビリティ</strong></td>
+            <td>センシングカメラ、LiDAR遮光部材</td>
+            <td>車載電装・Tier1光学メーカー</td>
+            <td>過酷な温度環境(-40〜125℃)下での低反射維持</td>
+          </tr>
+          <tr>
+            <td><strong>精密・医療機器</strong></td>
+            <td>分析光学系内部、測定チャンバー</td>
+            <td>分析器・医療機器メーカー</td>
+            <td>微弱光検出時のノイズ光抑制</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const ctxOpt = document.getElementById('opticsChart').getContext('2d');
+    new Chart(ctxOpt, {
+      type: 'line',
+      data: {
+        labels: ['400nm(紫)', '550nm(緑)', '700nm(赤)', '850nm(近赤外)', '940nm(近赤外)', '1050nm(赤外)'],
+        datasets: [
+          {
+            label: '一般的な黒色アルマイト/一般黒色塗料',
+            data: [4.5, 5.0, 6.2, 12.5, 18.0, 22.0],
+            borderColor: '#94a3b8',
+            borderDash: [5, 5],
+            backgroundColor: 'transparent',
+            tension: 0.3
+          },
+          {
+            label: 'T-BLACK センサー特化塗膜 (本企画)',
+            data: [1.2, 1.1, 1.3, 1.8, 2.0, 2.3],
+            borderColor: '#0284c7',
+            backgroundColor: 'rgba(2, 132, 199, 0.1)',
+            fill: true,
+            tension: 0.3,
+            borderWidth: 3
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { position: 'bottom' },
+          title: { display: true, text: '分光全反射率(%) 比較イメージ' }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            max: 25,
+            ticks: { callback: v => v + '%' }
+          }
+        }
+      }
+    });
+  </script>
+
+  <footer>
+    <img src="logo.png" alt="OKITSUMO Logo" class="footer-logo">
+    <p><strong>株式会社オキツモ 社内技術提案資料</strong></p>
+    <p style="margin-top: 0.4rem;">作成者: 伊藤 明文 ｜ 作成日: 2026年8月21日</p>
+    <p style="margin-top: 0.4rem; font-size: 0.8rem; color: #94a3b8;">※ 本資料は社内での技術・事業検討用です。特許調査(FTO)及び専門家確認を開発・販売前に実施します。</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI・LLMデータセンター向け特殊塗料 開発企画 | オキツモ社内提案</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="OKITSUMO Logo" class="nav-logo">
+      <div class="nav-brand-text">
+        <span class="nav-brand-main">オキツモ株式会社</span>
+        <span class="nav-brand-sub">AI・LLM DC Coating Proposal</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">概要・市場背景</a></li><li><a href="project1.html">企画1: 結露防止・防食</a></li><li><a href="project2.html">企画2: 放熱・熱管理</a></li><li><a href="project3.html">企画3: 低反射・光学黒</a></li><li><a href="roadmap.html">優先度・工程表</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="hero-banner">
+      <div class="hero-header-row">
+        <div class="hero-logo-box">
+          <img src="logo.png" alt="OKITSUMO" class="hero-logo">
+        </div>
+        <span class="hero-tag">社内技術提案 2026</span>
+      </div>
+      <h1 class="hero-title">AI・LLMデータセンター向け<br>特殊塗料 開発企画</h1>
+      <p style="font-size: 1.1rem; color: #e2e8f0; margin-bottom: 1.2rem;">
+        株式会社オキツモのコア技術（耐熱・放熱・断熱・光学制御・現場施工）を活かした新市場展開
+      </p>
+      <div class="hero-meta">
+        <span>👤 作成者: 伊藤 明文</span>
+        <span>📅 2026年8月21日</span>
+        <span>🏢 株式会社オキツモ</span>
+      </div>
+    </div>
+
+    <!-- 開発の基本方針 -->
+    <div class="card">
+      <h2 class="card-title">企画の目的 & 基本方針</h2>
+      <p style="margin-bottom: 1.2rem;">
+        LLM（大規模言語モデル）や生成AIの急激な拡大に伴い、データセンターは<strong>「高発熱・高密度・液冷化」</strong>へ急転換しています。
+        本提案は、オキツモが長年培った技術基盤を活用し、大規模な新規設備投資を抑えながら、拡大する周辺インフラ市場へ参入するための開発戦略です。
+      </p>
+      <div class="grid-3">
+        <div style="background: #f8fafc; padding: 1.2rem; border-radius: 8px; border-left: 4px solid #0070f3;">
+          <h4 style="color: #0f2b48; margin-bottom: 0.4rem;">💡 小投資・即戦力</h4>
+          <p style="font-size: 0.9rem; color: #475569;">大規模設備投資を行わず、既存の調合・分散・焼付け・現場施工設備をフル活用。</p>
+        </div>
+        <div style="background: #f8fafc; padding: 1.2rem; border-radius: 8px; border-left: 4px solid #10b981;">
+          <h4 style="color: #0f2b48; margin-bottom: 0.4rem;">🛡️ 周辺・現場補修から参入</h4>
+          <p style="font-size: 0.9rem; color: #475569;">チップ直上ではなく、冷却配管、熱交換器(CDU)、架台、電源筐体などの外面・保全を狙う。</p>
+        </div>
+        <div style="background: #f8fafc; padding: 1.2rem; border-radius: 8px; border-left: 4px solid #8b5cf6;">
+          <h4 style="color: #0f2b48; margin-bottom: 0.4rem;">🌐 広範な横展開</h4>
+          <p style="font-size: 0.9rem; color: #475569;">AI DCに特化せず、一般工場の冷却設備、通信インフラ、FA光学検査機器へも同時展開。</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 市場データ & グラフ -->
+    <div class="card">
+      <h2 class="card-title">データセンター市場の急拡大と需要予測</h2>
+      <div class="grid-2" style="align-items: center;">
+        <div>
+          <table class="styled-table">
+            <thead>
+              <tr>
+                <th>指標</th>
+                <th>数値 / 予測</th>
+                <th>背景・意味</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>世界DC市場</strong></td>
+                <td><span class="badge badge-blue">6,241億ドル</span> (2029年)</td>
+                <td>2025年(4,525億ドル)比 <strong>+38%成長</strong></td>
+              </tr>
+              <tr>
+                <td><strong>国内AIインフラ</strong></td>
+                <td><span class="badge badge-green">約1兆円</span> (2030年)</td>
+                <td>サーバー・ストレージ需要が約3倍に急増</td>
+              </tr>
+              <tr>
+                <td><strong>世界DC電力需要</strong></td>
+                <td><span class="badge badge-amber">945 TWh</span> (2030年)</td>
+                <td>2024年(415TWh)から<strong>倍増超</strong>の見通し</td>
+              </tr>
+              <tr>
+                <td><strong>国内最大需要電力</strong></td>
+                <td><span class="badge badge-purple">約9倍</span> (2035年度)</td>
+                <td>DC・半導体工場の新増設による急増</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="background: #fff; padding: 1rem; border-radius: 10px; border: 1px solid #e2e8f0;">
+          <h4 style="text-align: center; color: #334155; margin-bottom: 0.8rem; font-size: 0.95rem;">世界データセンター市場規模推移 (億ドル)</h4>
+          <canvas id="marketChart" width="400" height="230"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- 需要構造フロー -->
+    <div class="card">
+      <h2 class="card-title">LLM・生成AIから塗料需要への波及構造</h2>
+      <div class="flowchart">
+        <div class="flow-step">1. LLM・生成AIの急速な普及</div>
+        <div class="flow-arrow">▼</div>
+        <div class="flow-step">2. GPU計算需要・消費電力・発熱量の急増</div>
+        <div class="flow-arrow">▼</div>
+        <div class="flow-step">3. サーバーラックの高密度化 & 直冷・液浸冷却の導入</div>
+        <div class="flow-arrow">▼</div>
+        <div class="flow-step">4. 冷却水配管・CDU・熱交換器・電源筐体の大量増設</div>
+        <div class="flow-arrow">▼</div>
+        <div class="flow-step highlight">
+          ★ 結露防止・防食・補助放熱・低反射(センサ用) 特殊塗料の需要発生！
+        </div>
+      </div>
+    </div>
+
+    <!-- 3つの企画ナビゲーション -->
+    <h2 style="font-size: 1.4rem; color: #0f2b48; margin: 2rem 0 1rem;">オキツモが挑む3つの開発企画</h2>
+    <div class="grid-3">
+      <div class="card" style="border-top: 4px solid #0070f3;">
+        <span class="badge badge-blue">企画 1</span>
+        <h3 style="margin: 0.6rem 0; font-size: 1.15rem;">液冷向け 結露防止・防食・補修</h3>
+        <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+          冷水配管や熱交換器の結露と発錆を抑え、停止工事なしで現場補修を可能にする塗膜設計。
+        </p>
+        <a href="project1.html" class="btn btn-outline" style="width: 100%; text-align: center;">詳細を見る →</a>
+      </div>
+
+      <div class="card" style="border-top: 4px solid #f59e0b;">
+        <span class="badge badge-amber">企画 2</span>
+        <h3 style="margin: 0.6rem 0; font-size: 1.15rem;">高放射率・耐熱放熱コーティング</h3>
+        <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+          電源筐体や通信盤、熱交換器の外面に高赤外放射率を付与し、温度ムラを抑えて受動冷却を補助。
+        </p>
+        <a href="project2.html" class="btn btn-outline" style="width: 100%; text-align: center;">詳細を見る →</a>
+      </div>
+
+      <div class="card" style="border-top: 4px solid #10b981;">
+        <span class="badge badge-green">企画 3</span>
+        <h3 style="margin: 0.6rem 0; font-size: 1.15rem;">AI視覚・近赤外 低反射耐熱黒</h3>
+        <p style="font-size: 0.88rem; color: #64748b; margin-bottom: 1rem;">
+          T-BLACK技術を応用し、AI画像検査やLiDAR、近赤外センサーの誤検知・迷光を徹底低減。
+        </p>
+        <a href="project3.html" class="btn btn-outline" style="width: 100%; text-align: center;">詳細を見る →</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const ctx = document.getElementById('marketChart').getContext('2d');
+    new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['2025年', '2026年(予)', '2027年(予)', '2028年(予)', '2029年(予)'],
+        datasets: [{
+          label: '世界DC市場規模 (億ドル)',
+          data: [4525, 4900, 5320, 5760, 6241],
+          backgroundColor: ['rgba(15, 43, 72, 0.7)', 'rgba(0, 112, 243, 0.7)', 'rgba(0, 112, 243, 0.8)', 'rgba(0, 112, 243, 0.9)', 'rgba(0, 198, 255, 0.9)'],
+          borderColor: '#0070f3',
+          borderWidth: 1,
+          borderRadius: 6
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false }
+        },
+        scales: {
+          y: {
+            beginAtZero: false,
+            min: 4000,
+            max: 6500,
+            ticks: {
+              callback: value => '$' + value + 'B'
+            }
+          }
+        }
+      }
+    });
+  </script>
+
+  <footer>
+    <img src="logo.png" alt="OKITSUMO Logo" class="footer-logo">
+    <p><strong>株式会社オキツモ 社内技術提案資料</strong></p>
+    <p style="margin-top: 0.4rem;">作成者: 伊藤 明文 ｜ 作成日: 2026年8月21日</p>
+    <p style="margin-top: 0.4rem; font-size: 0.8rem; color: #94a3b8;">※ 本資料は社内での技術・事業検討用です。特許調査(FTO)及び専門家確認を開発・販売前に実施します。</p>
+  </footer>
+</body>
+</html>

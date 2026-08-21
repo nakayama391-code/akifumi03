@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI・LLMデータセンター向け特殊塗料 開発企画 | オキツモ社内提案</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">
+      <img src="logo.png" alt="OKITSUMO Logo" class="nav-logo">
+      <div class="nav-brand-text">
+        <span class="nav-brand-main">オキツモ株式会社</span>
+        <span class="nav-brand-sub">AI・LLM DC Coating Proposal</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">概要・市場背景</a></li><li><a href="project1.html">企画1: 結露防止・防食</a></li><li><a href="project2.html" class="active">企画2: 放熱・熱管理</a></li><li><a href="project3.html">企画3: 低反射・光学黒</a></li><li><a href="roadmap.html">優先度・工程表</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="hero-banner" style="background: linear-gradient(135deg, #7c2d12 0%, #ea580c 100%);">
+      <div class="hero-header-row">
+        <div class="hero-logo-box">
+          <img src="logo.png" alt="OKITSUMO" class="hero-logo">
+        </div>
+        <span class="hero-tag">開発企画 2</span>
+      </div>
+      <h1 class="hero-title">AI機器・熱設備向け 高放射率・耐熱放熱コーティング</h1>
+      <p style="font-size: 1.1rem; color: #ffedd5;">赤外放射率を高め、筐体外面・熱交換器からの受動的放熱と温度均一化を支援</p>
+    </div>
+
+    <!-- コンセプト -->
+    <div class="concept-box" style="background: #fff7ed; border-color: #fed7aa; border-left-color: #f97316;">
+      <div style="font-weight: 600; color: #c2410c; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.1em; text-align: center;">Project Concept</div>
+      <div class="concept-quote" style="color: #9a3412;">「塗る熱マネジメント」</div>
+      <p style="text-align: center; color: #431407; font-size: 0.95rem;">
+        暖房機・工業炉で培ったオキツモの「放熱・輻射技術」を、高発熱AI周辺機器の筐体冷却補助へ応用。
+      </p>
+    </div>
+
+    <!-- 役割分担と立ち位置 -->
+    <div class="card">
+      <h2 class="card-title">塗料の位置づけと役割分担（明確な差別化）</h2>
+      <div class="grid-2" style="align-items: center;">
+        <div>
+          <p style="margin-bottom: 1rem; color: #475569;">
+            本企画では<strong>「塗料単体でGPUを冷やす」といった過大な訴求は行いません。</strong>
+            主冷却（液冷プレート・ファン）を補佐し、<strong>外面からの赤外放射放熱・ホットスポット緩和・耐熱保護</strong>を一手に担う現実的な材料として位置づけます。
+          </p>
+          <div style="background: #f8fafc; padding: 1rem; border-radius: 8px; border-left: 4px solid #ea580c;">
+            <strong style="color: #9a3412;">避けるべき領域:</strong> チップ直上のTIM材やヒートシンク代替<br>
+            <strong style="color: #15803d;">狙うべき領域:</strong> 電源筐体、UPS、熱交換器外面、通信盤、電装ボックス
+          </div>
+        </div>
+        <div>
+          <div style="background: #f1f5f9; padding: 1.2rem; border-radius: 10px;">
+            <div style="font-size: 0.9rem; font-weight: bold; margin-bottom: 0.5rem;">冷却の役割分担イメージ</div>
+            <div style="margin-bottom: 0.8rem;">
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 2px;">
+                <span>主冷却（液冷・空冷ファン・熱交換器）</span>
+                <span>主役 (80〜90%)</span>
+              </div>
+              <div style="background: #cbd5e1; border-radius: 4px; height: 16px; overflow: hidden;">
+                <div style="background: #0284c7; width: 85%; height: 100%;"></div>
+              </div>
+            </div>
+            <div>
+              <div style="display: flex; justify-content: space-between; font-size: 0.85rem; margin-bottom: 2px;">
+                <span>補助放熱塗膜（高放射率＋外面均熱化）</span>
+                <span>アシスト (10〜15%)</span>
+              </div>
+              <div style="background: #cbd5e1; border-radius: 4px; height: 16px; overflow: hidden;">
+                <div style="background: #ea580c; width: 35%; height: 100%;"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 対象部位と材料設計 -->
+    <div class="grid-2">
+      <div class="card">
+        <h2 class="card-title">狙う対象部位・機器</h2>
+        <ul style="padding-left: 1.2rem; color: #475569; display: flex; flex-direction: column; gap: 0.6rem;">
+          <li><strong>電源・受変電設備:</strong> AIサーバー室向け大容量UPS、整流器、電源盤筐体</li>
+          <li><strong>エッジAI端末:</strong> 工場や屋外に設置される密閉型・ファンレス金属筐体</li>
+          <li><strong>熱交換設備:</strong> CDU外面、チラー外面、工業用温調機、熱交換ダクト</li>
+          <li><strong>通信インフラ:</strong> 5G/6G基地局機器、高速光トランシーバ外装</li>
+          <li><strong>既存熱設備:</strong> 乾燥機、電気炉、コンプレッサー外面の省エネ均熱化</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2 class="card-title">材料選定と開発の方向性</h2>
+        <table class="styled-table" style="margin: 0;">
+          <thead>
+            <tr>
+              <th>要素</th>
+              <th>候補材料</th>
+              <th>狙い・効果</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>バインダー</strong></td>
+              <td>シリコーン、耐熱エポキシ、アクリル</td>
+              <td>耐熱性・金属密着性・作業性</td>
+            </tr>
+            <tr>
+              <td><strong>放射性顔料</strong></td>
+              <td>黒色酸化鉄、カーボン、グラファイト</td>
+              <td>遠赤外放射率(ε > 0.90)向上</td>
+            </tr>
+            <tr>
+              <td><strong>補強材</strong></td>
+              <td>シリカ、アルミナ、マイカ</td>
+              <td>塗膜強度、均熱伝導性、絶縁性</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 営業ターゲット -->
+    <div class="card">
+      <h2 class="card-title">営業展開先 & 差別化戦略</h2>
+      <div class="grid-3">
+        <div style="background: #f8fafc; padding: 1.2rem; border-radius: 8px;">
+          <h4 style="color: #9a3412; margin-bottom: 0.4rem;">① 通信・電源装置メーカー</h4>
+          <p style="font-size: 0.88rem; color: #475569;">高密度給電で盤内温度が上昇するUPS・整流器メーカーへの外面放熱・温度むら低減提案。</p>
+        </div>
+        <div style="background: #f8fafc; padding: 1.2rem; border-radius: 8px;">
+          <h4 style="color: #9a3412; margin-bottom: 0.4rem;">② エッジAI・FA機器メーカー</h4>
+          <p style="font-size: 0.88rem; color: #475569;">防塵・防水のためファンレス密閉構造が求められる小型AI処理端末の放熱アシスト。</p>
+        </div>
+        <div style="background: #f8fafc; padding: 1.2rem; border-radius: 8px;">
+          <h4 style="color: #9a3412; margin-bottom: 0.4rem;">③ 熱交換器・温調器メーカー</h4>
+          <p style="font-size: 0.88rem; color: #475569;">チラーや熱交換ダクト外面の耐候保護＋放熱効率向上によるエネルギー効率改善。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <img src="logo.png" alt="OKITSUMO Logo" class="footer-logo">
+    <p><strong>株式会社オキツモ 社内技術提案資料</strong></p>
+    <p style="margin-top: 0.4rem;">作成者: 伊藤 明文 ｜ 作成日: 2026年8月21日</p>
+    <p style="margin-top: 0.4rem; font-size: 0.8rem; color: #94a3b8;">※ 本資料は社内での技術・事業検討用です。特許調査(FTO)及び専門家確認を開発・販売前に実施します。</p>
+  </footer>
+</body>
+</html>
